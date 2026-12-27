@@ -25,21 +25,24 @@ Tarih: 27.12.2026 · Hazırlayan: Ofis yöneticisi · Durum: Taslak, CEO kararı
 
 ## (b) Mevzuatın yarattığı fırsat ve aciliyet
 
+Bu bölüm 27.12.2026'da Resmi Gazete metniyle kısmen doğrulandı. Ayrıntılar `docs/mevzuat.md` dosyasında.
+
 | Konu | Bilgi | Durum |
 |---|---|---|
-| Yasal dayanak | Türk Gıda Kodeksi Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği (RG 26.01.2017) ve sonraki değişiklikleri; Bakanlık rehberi (2026'da güncellendiği söyleniyor: 10 veya 13 Mart). | [Doğrulanamadı] |
-| 14 alerjen | Toplu tüketim yerlerinde 2020'den beri zorunlu. | [Doğrulanamadı] Birçok kaynak tutarlı. |
-| İçerik beyanı | Ulusal zincirler 01.07.2026; aynı ilde 3+ şubesi olanlar ve diğer işletmeler 31.12.2026. | [Doğrulanamadı] Kaynaklar tutarlı ama hiçbiri resmi değil. |
-| Kalori beyanı | Zincirler için daha erken; diğer işletmeler 31.12.2027. | [Doğrulanamadı] |
-| Sunum şekli | Menü, duvar panosu, broşür, dijital ekran ya da QR kod kabul ediliyor. | [Doğrulanamadı] Haber kaynakları. QR kullanılıyorsa "karekod uyarısının asılması" gerektiği belirtiliyor. |
-| Denetim ve ceza | Bakanlık denetimi, 5996 sayılı Kanun kapsamında idari para cezası. Bloglarda "cironun %1'i" ve "ürün başına yaklaşık 3.973 TL" gibi tutarlar dolaşıyor. | [Doğrulanamadı] Tutarlar çelişkili. %1 oranı kanunda taklit, tağşiş ve yanıltıcı beyanla ilgili görünüyor. **Satış materyalinde ceza tutarı kullanılmamalı.** |
+| Kapsam | Yönetmelik toplu tüketim yerlerini de kapsıyor (RG 26.01.2017, Madde 2/3). | ✓ Doğrulandı |
+| Menüde zorunlu bilgiler (yönetmelik) | Ad, 14 alerjen, alkol ve domuz bilgisi; menü, tahta ya da broşürle sunulur (Madde 15/5). | ✓ Doğrulandı |
+| Kılavuz bağlayıcı | İşletmeler Bakanlık kılavuzlarına uymak zorunda; 2024 değişikliğine uyum için son tarih 31.12.2026 (RG 06.04.2024, 32512). | ✓ Doğrulandı |
+| Domuz ifadesi | "Domuzdan elde edilen … içerir" (2024 değişikliği, Ek-2 satır 7.1). | ✓ Doğrulandı. v0'daki ifade düzeltilmeli. |
+| İçerik ve kalori takvimi | Zincirler 01.07.2026; diğerleri içerik 31.12.2026, enerji 31.12.2027. **Yönetmelik metninde yok**, büyük olasılıkla kılavuzda. | [Doğrulanamadı] Kılavuz okunamadı. |
+| QR ve "karekod uyarısı" | Dijital ekran ve QR'ın kabul edildiği söyleniyor. | [Doğrulanamadı] Kılavuz okunamadı. |
+| Denetim ve ceza | Yaptırım 5996 sayılı Kanuna göre uygulanır (Madde 51). Bloglardaki "%1 ciro" ve "ürün başına yaklaşık 3.973 TL" tutarları doğrulanamadı. | Dayanak ✓, tutarlar [Doğrulanamadı]. **Satışta ceza tutarı kullanılmamalı.** |
 
 **Fırsat ve aciliyet [Tahmin]:**
 - 1 Ocak 2027'den itibaren denetimlerde içerik beyanı aranacak. Ocak ve Şubat 2027'de "geç kalanlar" dalgası bekleniyor.
 - 31.12.2027 kalori son tarihi, ikinci ve daha büyük dalgayı getirecek. Kaloriyi tariften elle hesaplamak işletmeler için zor; asıl katma değerimiz burada.
 - **Satış dili korkuya dayanmamalı.** "Cezadan korunun" yerine "beyanınız tarifinizle tutarlı olsun, denetimde gösterin" denmeli. Hem doğru hem de hukuken daha güvenli.
 
-**Yapılacak iş:** K1 kartı (mevzuat teyidi) bu tablodaki her satırı resmi metinle doğrulayacak. Resmi sitelere erişim için ayrıca ağ izni istenecek.
+**Yapılacak iş:** K1 kartının kalan kısmı Bakanlık kılavuzunun okunması. tarimorman.gov.tr bu ortamdan bağlantıyı reddediyor.
 
 ## (c) Ürün paketleme ve fiyat modeli (TL, KDV hariç, hepsi [Tahmin])
 
@@ -240,4 +243,7 @@ Not: Pages'i açacak API bu ortamdan kapalı. CEO'nun bunu repo ayarlarından ke
   - [Uğurlu Menü](https://www.ugurlumenu.com/)
   - [Internetdedektifi](https://www.internetdedektifi.com/qr-menu)
   - [Dijital Porsiyon](https://dijitalporsiyon.com/)
-- Resmi metinler (Resmi Gazete, Tarım ve Orman Bakanlığı) bu ortamdan erişilemedi. K1 kartında doğrulanacak.
+- Resmi metinler:
+  - [RG 26.01.2017, 29960 mük.](https://www.resmigazete.gov.tr/eskiler/2017/01/20170126M1-6.htm)
+  - [RG 06.04.2024, 32512](https://www.resmigazete.gov.tr/eskiler/2024/04/20240406-17.htm)
+  - Bakanlık kılavuzu okunamadı.
